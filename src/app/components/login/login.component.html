@@ -1,0 +1,23 @@
+<div class="login-container">
+    <mat-card class="login-card">
+      <mat-card-title style="font-size: 24px; font-weight: bold; color: #0A1931;">
+        Welcome Back!
+      </mat-card-title>
+      <mat-card-content>
+        <mat-form-field appearance="outline" style="width: 100%;">
+          <mat-label>Username</mat-label>
+          <input matInput type="text" [(ngModel)]="username"  autocomplete="off"/>
+        </mat-form-field>
+  
+        <mat-form-field appearance="outline" style="width: 100%; margin-top: 15px;">
+          <mat-label>Password</mat-label>
+          <input matInput type="password" [(ngModel)]="password" autocomplete="off"/>
+        </mat-form-field>
+  
+        <button mat-raised-button color="primary" (click)="onLogin()" [disabled]="!username || !password" style="margin-top: 15px;">
+          Login
+        </button>
+      </mat-card-content>
+    </mat-card>
+  </div>
+  

@@ -1,0 +1,65 @@
+// Full-page background with abstract design
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #0A1931, #185ADB);
+    position: relative;
+    overflow: hidden;
+  }
+  
+  // Abstract shapes for a stylish look
+  .login-container::before,
+  .login-container::after {
+    content: "";
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    background: rgba(255, 228, 196, 0.2); // Beige color
+    border-radius: 50%;
+    filter: blur(80px);
+  }
+  
+  .login-container::before {
+    top: 10%;
+    left: 10%;
+  }
+  
+  .login-container::after {
+    bottom: 10%;
+    right: 10%;
+  }
+  
+  // Login Card Styling
+  .login-card {
+    width: 400px;
+    padding: 30px;
+    border-radius: 12px;
+    background: #F5F5DC; // Beige color
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    animation: fadeIn 0.8s ease-in-out;
+  }
+  
+  // Button animation
+  button {
+    transition: all 0.3s ease-in-out;
+  }
+  
+  button:hover {
+    transform: scale(1.05);
+  }
+  
+  // Fade-in effect
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  

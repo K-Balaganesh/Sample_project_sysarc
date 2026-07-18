@@ -1,0 +1,8 @@
+<nav>
+    <ul>
+      <li *ngFor="let page of allowedPages">
+        <a [routerLink]="page.path">{{ page.name }}</a>
+      </li>
+    </ul>
+  </nav>
+  

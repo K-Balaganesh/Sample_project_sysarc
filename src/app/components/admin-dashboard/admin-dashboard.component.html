@@ -1,0 +1,21 @@
+<mat-sidenav-container>
+    <mat-sidenav mode="side" opened>
+      <mat-nav-list>
+        <ng-container *ngFor="let menu of menus">
+          <mat-list-item (click)="toggleSubmenu(menu)">
+            {{ menu.name }}
+            <mat-icon *ngIf="menu.children?.length">expand_more</mat-icon>
+          </mat-list-item>
+          <div *ngIf="menu.expanded">
+            <mat-list-item *ngFor="let sub of menu.children" [routerLink]="sub.route">
+              └ {{ sub.name }}
+            </mat-list-item>
+          </div>
+        </ng-container>
+      </mat-nav-list>
+    </mat-sidenav>
+    <mat-sidenav-content>
+      <router-outlet></router-outlet>
+    </mat-sidenav-content>
+  </mat-sidenav-container>
+  
